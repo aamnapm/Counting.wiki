@@ -8,9 +8,9 @@ Then go to **application.properties** and add below config:
 
 Second, Add your dataBase dependency in **pom.xml** file (In this project dataBase is [postgres](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads))
  > <dependency>
-            <groupId>org.postgresql</groupId>
-            <artifactId>postgresql</artifactId>
-            <version>42.2.8</version>
+ >           <groupId>org.postgresql</groupId>
+ >           <artifactId>postgresql</artifactId>
+ >           <version>42.2.8</version>
  > </dependency>
 
 Then go to **application.properties** and add below config
