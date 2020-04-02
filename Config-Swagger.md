@@ -36,3 +36,4 @@ Now Add below Code:
                 .build();
     }
 
+On class controller add `@Api(value = "your title")`
