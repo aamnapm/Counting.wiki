@@ -4,7 +4,7 @@
 ***
 First, [Initialize](https://start.spring.io/) your spring-boot project.
 Then go to application.properties and add below config:
->> server.port=8090
+  server.port=8090
 ***
 
 Second, Add your dataBase dependency in pom.xml file (In this project dataBase is [postgres](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads))
