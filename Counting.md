@@ -23,3 +23,4 @@ Then go to **application.properties** and add below config
 > `spring.jpa.hibernate.ddl-auto=create-drop`
 > `#spring.jpa.hibernate.ddl-auto=update`
 > `spring.jpa.show-sql=true`
+
