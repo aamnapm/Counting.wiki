@@ -36,4 +36,4 @@ Now Add below Code:
                 .build();
     }
 
-On class controller add `@Api(value = "your title")`
+On class controller add `@Api(value = "your title") ` and On the Entity or DTO class add `@ApiModel(value = "dto",description = "description")`
