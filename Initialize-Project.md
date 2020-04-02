@@ -1,7 +1,3 @@
-
-
-## Initialize Project
-
 First, [Initialize](https://start.spring.io/) your spring-boot project.
 Then go to **application.properties** and add below config:
 
