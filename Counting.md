@@ -17,12 +17,12 @@ Second, Add your dataBase dependency in **pom.xml** file (In this project dataBa
 
 Then go to **application.properties** and add below config
 
-> `spring.datasource.url=jdbc:postgresql://localhost:5432/counting `
-> `spring.datasource.driver-class-name=org.postgresql.Driver`
-> `spring.datasource.username=********`
-> `spring.datasource.password=********`
-> `spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect`
-> `spring.jpa.hibernate.ddl-auto=create-drop`
-> `#spring.jpa.hibernate.ddl-auto=update`
-> `spring.jpa.show-sql=true`
+      spring.datasource.url=jdbc:postgresql://localhost:5432/counting
+      spring.datasource.driver-class-name=org.postgresql.Driver
+      spring.datasource.username=********
+      spring.datasource.password=********
+      spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
+      spring.jpa.hibernate.ddl-auto=create-drop
+      #spring.jpa.hibernate.ddl-auto=update
+      spring.jpa.show-sql=true
 
