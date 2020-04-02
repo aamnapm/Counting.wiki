@@ -1,5 +1,9 @@
+
+***
 ## Initialize Project
 First, [Initialize](https://start.spring.io/) your spring-boot project.
+***
+
 Second, Add your dataBase dependency in pom.xml file (In this project dataBase is [postgres](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads))
 `
  <dependency>
@@ -18,5 +22,3 @@ spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
 spring.jpa.hibernate.ddl-auto=create-drop
 #spring.jpa.hibernate.ddl-auto=update
 spring.jpa.show-sql=true`
-
-
