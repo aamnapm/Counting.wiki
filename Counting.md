@@ -16,7 +16,7 @@ Second, Add your dataBase dependency in **pom.xml** file (In this project dataBa
 
 Then go to **application.properties** and add below config
 
-> spring.datasource.url=jdbc:postgresql://localhost:5432/counting 
+> `spring.datasource.url=jdbc:postgresql://localhost:5432/counting `
 > spring.datasource.driver-class-name=org.postgresql.Driver
 > spring.datasource.username=********
 > spring.datasource.password=********
